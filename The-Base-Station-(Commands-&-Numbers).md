@@ -1,7 +1,7 @@
 ## Overview
 In order to program a command, both a command and a number must be combined. Once a valid pair has been scanned, the base station will transmit a command to the robot.
 
-Commands and numbers are stored on seperate NFC tags, so in order to make the robot drive forwards 100cm the "Forwards" command must be scanned, as well as the "100cm" number.
+Commands and numbers are stored on seperate NFC tags, so in order to make the robot drive forwards 100cm the "Forwards" command must be scanned, as well as the "100cm" number. A more in depth explanation of how command data should be stored on NFC tags is given [here.](https://github.com/SamGriffen/NFCBot/wiki/Writing-NFC-Tags-(Writing-Method-&-Data-Structure))
 
 The base station will indicate status via obnoxious beepig noises.
 
@@ -15,7 +15,10 @@ Commands are made up of a single character. Some commands are stored to transmit
 - **C:** Clear, executes on the base station. Clears the currently saved command/number.
 
 ## Numbers
-An NFC tag with a number can be one of two types, a distance (D) or an angle (A). Distance tags can be paired with an F or B command, while angle tags can be paired with an L or R command.
+NFC tags can contain numbers in the following formats:
+
+- **A:** Angle. This can be paired with an **L** or **R** command in order to make the robot turn a specific angle.
+- **D:** Distance. This can be paired with an **F** or **B** command in order to make the robot move forwards or backwards.
 
 ## Reading Tags
 When the base station reads a tag, it will give it's status in the form of obnoxious beeping noises. The beep sequences are as follows:
