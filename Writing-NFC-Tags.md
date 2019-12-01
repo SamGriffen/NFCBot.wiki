@@ -5,7 +5,7 @@ When prompted, the user can enter a string. This string is *exactly* what will b
 NFC tag data *must* take the format: `[CHARACTER][NUMBER]`. The number component of the data is optional if it is a command card.
 
 Some examples of valid cards:
--`F`  Forward command
--`L`  Left command
--`D50`  100cm distance card
--`A180`  180 degree angle
+- `F`  Forward command
+- `L`  Left command
+- `D50`  100cm distance card
+- `A180`  180 degree angle
