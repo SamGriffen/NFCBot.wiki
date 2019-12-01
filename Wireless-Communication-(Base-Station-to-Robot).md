@@ -1,0 +1,1 @@
+Currently, HC12 modules are used as the communication link. Once configured as a pair, these modules are really easy to work with, as they act as a serial link between the two Arduinos. The only requirement is the SoftwareSerial library.
